@@ -40,8 +40,8 @@
   <body class="font-karla">
     <div id="app">
       <header class="bg-header">
-        <div class="header-inner flex items-center mt-0 mb-0 mx-auto w-96 gap-4">
-          <img src="./images/pumpkin.png" class="pumpkin-img" />
+        <div class="header-inner flex items-center mt-0 mb-0 mx-auto w-96 gap-4 p-0 pt-2.5">
+          <img src="./pumpkin.png" class="pumpkin-img w-20" />
           <div>
             <h2 class="text-center text-h1">Pumpkin's Purrfect...</h2>
             <h1 class="text-h1 text-[28px] text-center">Meme Picker</h1>
@@ -49,20 +49,20 @@
         </div>
       </header>
       <main>
-        <h3 class="m-6">Select Your Current Emotion</h3>
-        <div class="controls-container">
-          <div class="emotion-radios" id="emotion-radios"></div>
-          <div class="gifs-check">
-            <label for="gifs-only-option" class="gifs-check-label"
+        <h3 class="m-6 text-center font-bold">Select Your Current Emotion</h3>
+        <div class="controls-container flex flex-col w-48 m-0 mx-auto">
+          <div class="emotion-radios flex flex-col border-2 border-solid border-gray-border rounded-b-sm" id="emotion-radios"></div>
+          <div class="gifs-check flex items-center justify-center m-4">
+            <label for="gifs-only-option" class="gifs-check-label text-sm p-0.75 w-full cursor-pointer"
               >Animated GIFs only</label
             >
-            <input type="checkbox" id="gifs-only-option" />
+            <input type="checkbox" id="gifs-only-option" class="cursor-pointer"/>
           </div>
-          <button class="get-image-btn" id="get-image-btn">Get Image</button>
+          <button class="get-image-btn cursor-pointer bg-header text-h1 py-3.75 px-4.75 text-2xl border-none rounded-[5px] mb-2 hover:opacity-80" id="get-image-btn">Get Image</button>
         </div>
       </main>
-      <div class="meme-modal" id="meme-modal">
-        <button class="meme-modal-close-btn" id="meme-modal-close-btn">
+      <div class="meme-modal hidden fixed m-auto top-20 left-0 right-0 items-center justify-center border border-solid border-header rounded-[5px] w-105 h-122.5 bg-modal-bg" id="meme-modal">
+        <button class="meme-modal-close-btn absolute top-[2%] right-[2%] bg-transparent bordero-2 border-solid border-modal-border hover:border-2 hover:border-solid hover:border-modal-btn-hover hover:text-white hover:bg-modal-btn-hover" id="meme-modal-close-btn">
           X
         </button>
         <div id="meme-modal-inner"></div>

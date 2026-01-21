@@ -1,8 +1,18 @@
-@import "tailwindcss";
 @import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap");
+@import "tailwindcss";
 
 @theme {
+  /* Colors */
   --color-h1: #EED6D3;
-  --font-karla: "Karla", sans-serif;
   --color-header: #67595E;
+  --color-gray-border: #bcbcbc;
+  --color-modal-btn-hover: #bd301d;
+  --color-modal-border: #555;
+  --color-modal-bg: #fff0ee;
+  /* Fonts */
+  --font-karla: "Karla", sans-serif;
+}
+
+body {
+  font-family: 'Karla', sans-serif;
 }
