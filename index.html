@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html class="m-0" lang="en">
   <head>
     <!-- Meta Tags -->
     <meta charset="UTF-8" />
@@ -19,15 +19,54 @@
       Including author metadata is a common practice for attribution and documentation purposes in web development.
     -->
     <meta name="author" content="Braedan Royer" />
-    , https://github.com/braedanroyer
+    <!-- https://github.com/braedanroyer -->
     <meta name="robots" content="index, follow" />
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="/src/style.css" />
+    <!-- Font Family -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
     <!-- Title -->
     <title>pumpkins_purrfect_meme_picker</title>
+    <!-- Script -->
     <script type="module" src="/src/main.ts" defer></script>
   </head>
-  <body>
-    <div id="app"></div>
+  <body class="font-karla">
+    <div id="app">
+      <header class="bg-header">
+        <div class="header-inner flex items-center mt-0 mb-0 mx-auto w-96 gap-4">
+          <img src="./images/pumpkin.png" class="pumpkin-img" />
+          <div>
+            <h2 class="text-center text-h1">Pumpkin's Purrfect...</h2>
+            <h1 class="text-h1 text-[28px] text-center">Meme Picker</h1>
+          </div>
+        </div>
+      </header>
+      <main>
+        <h3 class="m-6">Select Your Current Emotion</h3>
+        <div class="controls-container">
+          <div class="emotion-radios" id="emotion-radios"></div>
+          <div class="gifs-check">
+            <label for="gifs-only-option" class="gifs-check-label"
+              >Animated GIFs only</label
+            >
+            <input type="checkbox" id="gifs-only-option" />
+          </div>
+          <button class="get-image-btn" id="get-image-btn">Get Image</button>
+        </div>
+      </main>
+      <div class="meme-modal" id="meme-modal">
+        <button class="meme-modal-close-btn" id="meme-modal-close-btn">
+          X
+        </button>
+        <div id="meme-modal-inner"></div>
+      </div>
+    </div>
   </body>
 </html>

@@ -1,1 +1,8 @@
 @import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,200..800;1,200..800&display=swap");
+
+@theme {
+  --color-h1: #EED6D3;
+  --font-karla: "Karla", sans-serif;
+  --color-header: #67595E;
+}
