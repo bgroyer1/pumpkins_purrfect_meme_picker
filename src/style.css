@@ -75,7 +75,7 @@ label{
     cursor: pointer;
 }
 
-.highlight{
+.highlight {
     background-color: #fff0ee;
     color: #bd301d;
     font-weight: bold;
@@ -87,6 +87,10 @@ label{
 
 input[type="radio"]{
     cursor: pointer;
+}
+
+input[type="radio"].highlight {
+  accent-color: #bd301d;
 }
 
 .gifs-check{
