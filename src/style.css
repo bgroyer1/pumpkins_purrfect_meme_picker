@@ -89,7 +89,7 @@ input[type="radio"]{
     cursor: pointer;
 }
 
-input[type="radio"].highlight {
+.radio.highlight input {
   accent-color: #bd301d;
 }
 
@@ -105,6 +105,10 @@ input[type="radio"].highlight {
     margin-right: 5px;
 }
 
+.gifs-only-option:checked {
+    accent-color: #bd301d;
+}
+
 .get-image-btn{
     background-color: #67595e;
     color: #eed6d3;
@@ -112,7 +116,14 @@ input[type="radio"].highlight {
     font-size: 24px;
     border: none;
     border-radius: 5px;
-    margin-bottom: 8px;
+    margin-bottom: 0;
+    cursor: pointer;
+    transition: transform ease 0.25s;
+}
+
+.get-image-btn:hover,
+.get-image-btn:focus {
+    transforM: scale(1.05)
 }
 
 /* modal */
@@ -132,6 +143,8 @@ input[type="radio"].highlight {
     height: 490px;
     background-color: #fff0ee;
 }
+
+
 
 .cat-img{
     max-width: 340px;
@@ -155,4 +168,17 @@ input[type="radio"].highlight {
     color: white;
     background-color: #bd301d;
     border: 2px solid #bd301d;
+}
+
+.error-div {
+    display: block;
+    text-align: center;
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+
+.error-div p {
+    text-transform: capitalize;
+    color: rgba(255, 0, 0, 0.85);
+    font-weight: 600;
 }
